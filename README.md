@@ -156,10 +156,8 @@ Launched **15+ apps** on the App Store & Google Play!
 
 <div align="center">
 
-<a href="https://github.com/ahmedzein-dev">
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ahmedzein-dev&theme=tokyonight" alt="GitHub stats"/>
-  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ahmedzein-dev&theme=tokyonight" alt="Top languages by commit"/>
-</a>
+<img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ahmedzein-dev&theme=tokyonight" alt="GitHub stats"/>
+<img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ahmedzein-dev&theme=tokyonight" alt="Top languages by commit"/>
 
 <br/>
 
