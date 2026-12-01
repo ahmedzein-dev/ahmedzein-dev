@@ -163,7 +163,7 @@ Launched **15+ apps** on the App Store & Google Play!
 
 <br/>
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=ahmedzein-dev&theme=tokyonight&hide_border=true)](https://github.com/ahmedzein-dev)
+[![GitHub Streak](https://github-readme-streak-stats-eight.vercel.app/?user=ahmedzein-dev&theme=tokyonight&hide_border=true)](https://github.com/ahmedzein-dev)
 
 <br/>
 
